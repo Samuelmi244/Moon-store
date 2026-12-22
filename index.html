@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moon Store PS4</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080d19;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #0d1424;
+    border-right: 1px solid #26344d;
+    padding: 30px 18px;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #60a5fa;
+    margin-bottom: 55px;
+}
+
+.menu-title {
+    color: #64748b;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+nav button {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #aab8ce;
+    text-align: left;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+nav button.active {
+    background: #17345e;
+    color: #69aaff;
+    border-color: #2862a1;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.welcome {
+    color: #7c91b1;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.status {
+    color: #8fa5c5;
+    font-size: 11px;
+}
+
+.status span {
+    color: #43e3a0;
+}
+
+.hero {
+    min-height: 330px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    border-radius: 16px;
+    border: 1px solid #304b75;
+    background:
+    radial-gradient(circle at 85% 20%, #385eae, transparent 40%),
+    linear-gradient(120deg, #14294b, #11172c 70%, #352052);
+}
+
+.tag {
+    display: inline-block;
+    background: #2875d0;
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 24px 0 14px;
+}
+
+.hero p {
+    color: #b5c5df;
+    font-size: 14px;
+}
+
+.explore {
+    margin-top: 25px;
+    background: #3989ed;
+    color: white;
+    border: none;
+    padding: 15px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.catalog {
+    margin-top: 40px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.game-card {
+    background: #121d31;
+    border: 1px solid #293b58;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.game-cover {
+    height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    background: linear-gradient(135deg, #174c86, #39245c);
+}
+
+.game-card h3 {
+    padding: 13px;
+    font-size: 14px;
+}
+
+.game-card p {
+    padding: 0 13px 14px;
+    color: #8498b9;
+    font-size: 11px;
+}
+
+.game-card:focus,
+button:focus {
+    outline: 3px solid #65aaff;
+    outline-offset: 3px;
+}
+
+footer {
+    margin-top: 45px;
+    border-top: 1px solid #26344d;
+    padding: 20px 0;
+    color: #7185a5;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width: 850px) {
+    .sidebar {
+        width: 155px;
+        padding: 20px 10px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .games {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+
+<div class="logo">🌙 MOON STORE</div>
+
+<p class="menu-title">MENU PRINCIPAL</p>
+
+<nav>
+<button class="active">⌂ Início</button>
+<button>▣ Todos os jogos</button>
+<button>♡ Favoritos</button>
+<button>⚙ Configurações</button>
+</nav>
+
+</aside>
+
+<main class="content">
+
+<header>
+<div>
+<p class="welcome">BEM-VINDO À</p>
+<h1>MOON STORE</h1>
+</div>
+
+<div class="status">
+<span>●</span> LOJA ONLINE
+</div>
+</header>
+
+<section class="hero">
+
+<div>
+<span class="tag">DESTAQUE</span>
+
+<h2>SUA PRÓXIMA<br>
+AVENTURA COMEÇA AQUI.</h2>
+
+<p>Explore nosso catálogo de jogos para PlayStation 4.</p>
+
+<button class="explore" id="explore">
+EXPLORAR JOGOS →
+</button>
+</div>
+
+</section>
+
+<section class="catalog" id="catalog">
+
+<div class="section-heading">
+<p class="welcome">EXPLORE NOSSO CATÁLOGO</p>
+<h2>Jogos de PS4</h2>
+</div>
+
+<div class="games" id="games"></div>
+
+</section>
+
+<footer>
+<span>🌙 MOON STORE</span>
+<span>PLAYSTATION 4</span>
+</footer>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
