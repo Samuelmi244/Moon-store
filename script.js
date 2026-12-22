@@ -1,32 +1,36 @@
 
 const jogos = [
-    { nome: "Aventura 01", categoria: "Aventura", simbolo: "⚔️" },
-    { nome: "Corrida 01", categoria: "Corrida", simbolo: "🏎️" },
-    { nome: "Ação 01", categoria: "Ação", simbolo: "🎮" },
-    { nome: "Esportes 01", categoria: "Esportes", simbolo: "⚽" }
-];
+    {
+            nome: "Minecraft",
+                    categoria: "Aventura / Sandbox",
+                            simbolo: "⛏️"
+                                }
+                                ];
 
-const container = document.getElementById("games");
+                                const container = document.getElementById("games");
 
-jogos.forEach(jogo => {
-    const card = document.createElement("div");
+                                container.innerHTML = "";
 
-    card.className = "game-card";
-    card.tabIndex = 0;
+                                jogos.forEach(jogo => {
+                                    const card = document.createElement("div");
 
-    card.innerHTML = `
-        <div class="game-cover">${jogo.simbolo}</div>
-        <h3>${jogo.nome}</h3>
-        <p>${jogo.categoria}</p>
-    `;
+                                        card.className = "game-card";
+                                            card.tabIndex = 0;
 
-    container.appendChild(card);
-});
+                                                card.innerHTML = `
+                                                        <div class="game-cover">${jogo.simbolo}</div>
+                                                                <h3>${jogo.nome}</h3>
+                                                                        <p>${jogo.categoria}</p>
+                                                                            `;
 
-document.getElementById("explore").onclick = () => {
-    document.getElementById("catalog").scrollIntoView({
-        behavior: "smooth"
-    });
-};
+                                                                                container.appendChild(card);
+                                                                                });
 
-console.log("MOON STORE V1 INICIADA!");
+                                                                                document.getElementById("explore").onclick = () => {
+                                                                                    document.getElementById("catalog").scrollIntoView({
+                                                                                            behavior: "smooth"
+                                                                                                });
+                                                                                                };
+
+                                                                                                console.log("MOON STORE V1 INICIADA!");
+                                                                                                
