@@ -1,6 +1,6 @@
 const jogos = [
     {
-        nome: "BioShock: The Collection",
+        nome: "Meu Jogo",
         categoria: "PS4",
         simbolo: "🎮",
         link: ""
